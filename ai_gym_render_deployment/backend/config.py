@@ -44,7 +44,7 @@ class Config:
     HOSTED_DEMO = HOSTED
     PUBLIC_ORIGIN = origin()
     CAMERA_ENABLED = not HOSTED or os.environ.get("GYM_ENABLE_CAMERA", "0") == "1"
-    ALLOW_REGISTRATION = not HOSTED
+    ALLOW_REGISTRATION = not HOSTED or os.environ.get("GYM_ALLOW_REGISTRATION", "0") == "1"
     SECRET_KEY = secret_key()
     SESSION_COOKIE_HTTPONLY = True
     SESSION_COOKIE_SAMESITE = "Lax"

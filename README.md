@@ -5,7 +5,7 @@ A full-stack AI-powered fitness assistant that integrates computer vision, machi
 
 ## Project Overview
 
-This project was developed individually as part of the Trivion certification project. It aims to demonstrate how artificial intelligence can support fitness planning, exercise tracking, motivation, and performance analysis.
+This project was developed as an individual AI and Machine Learning project. It demonstrates how artificial intelligence can support personalized fitness planning, exercise tracking, nutritional guidance, behavioral prediction, motivation, and performance analysis through an integrated web application.
 
 ## Core AI Modules
 

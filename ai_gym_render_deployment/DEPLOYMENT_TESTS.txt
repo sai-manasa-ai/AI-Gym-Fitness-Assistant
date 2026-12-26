@@ -1,0 +1,12 @@
+AI Gym & Fitness Assistant — separate hosted-demo build verification
+
+Environment: Linux x86_64, Python 3.12.16
+Original trained-model versions used: scikit-learn 1.10.0, joblib 1.6.0.
+Dependency check: No broken requirements found.
+Final test run: 55 tests in 11.560 seconds — OK.
+50 original project tests + 5 hosted-mode regression tests.
+Gunicorn local process (one worker, two threads): health endpoint HTTP 200, hosted demo notice displayed.
+JavaScript syntax check: PASS.
+Peak RSS during a local Linux model-load experiment: approximately 166 MiB before MediaPipe, 235 MiB after import, 371 MiB after a single Pose inference on a blank image. This is not a real-camera load test and does not guarantee the free host's resource limit.
+Camera inference is disabled by default in the public hosted demo and requires explicit configuration.
+Actual Render Docker build, online URL, HTTPS reverse proxy and browser camera still need verification after the owner deploys.

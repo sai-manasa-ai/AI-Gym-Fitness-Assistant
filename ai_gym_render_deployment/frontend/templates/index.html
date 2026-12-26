@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ app_name }} | Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/gym_portal.css', v='deploy1') }}">
+  <script src="{{ url_for('static', filename='js/gym_portal.js', v='deploy1') }}" defer></script>
+</head>
+<body data-hosted="{{ 'true' if hosted_demo else 'false' }}" data-camera-enabled="{{ 'true' if camera_enabled else 'false' }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="auth-screen" class="auth-screen">
+    <section class="auth-story">
+      <a class="brand" href="#"><span class="brand-mark">A</span><span>AI Gym<small>FITNESS ASSISTANT</small></span></a>
+      <div class="auth-hero"><div class="eyebrow">YOUR FITNESS, IN FOCUS</div><h1>Make every<br>move count<span>.</span></h1><p>Train smarter, build sustainable habits, and understand your progress with your personal AI fitness workspace.</p><div class="auth-feature"><span>✓</span> Real-time pose feedback</div><div class="auth-feature"><span>✓</span> Personalized planning &amp; insights</div><div class="auth-feature"><span>✓</span> Your progress, all in one place</div></div>
+      <div class="auth-foot">AI Gym &amp; Fitness Assistant · Project prototype</div>
+    </section>
+    <section class="auth-content"><div class="auth-panel">
+      <div class="eyebrow">WELCOME TO AI GYM</div><h2 id="auth-title">Welcome back.</h2><p id="auth-intro" class="muted">Sign in to your fitness workspace.</p>
+      <div class="segmented" role="group" aria-label="Account action"><button class="active" id="login-tab" type="button">Sign in</button><button id="register-tab" type="button" {% if not allow_registration %}hidden{% endif %}>Create account</button></div>
+      <form id="auth-form"><label id="name-label" hidden>Full name<input id="auth-name" autocomplete="name" maxlength="100"></label><label>Email address<input id="auth-email" type="email" autocomplete="email" required></label><label>Password<input id="auth-password" type="password" autocomplete="current-password" minlength="8" maxlength="128" required></label><button class="primary wide" id="auth-submit" type="submit">Sign in</button><div class="notice" id="auth-status" role="status" hidden></div></form>
+      {% if hosted_demo %}<div class="notice warning">Hosted demonstration: use fictional profile information only. Records may reset when the free server restarts. {% if not camera_enabled %}Live webcam analysis is available in the local application; the online demo provides synthetic motion analysis.{% else %}If you choose camera analysis, selected frames are sent to the hosted server, not your local computer.{% endif %} Ask the project owner for evaluator access.</div>{% else %}<p class="fine">Your workout records are linked to your account. Camera access is always optional and initiated by you.</p>{% endif %}
+    </div></section>
+  </div>
+  <div id="app" class="app" hidden>
+    <aside class="sidebar" id="sidebar"><a class="brand" href="#overview"><span class="brand-mark">A</span><span>AI Gym<small>FITNESS ASSISTANT</small></span></a><div class="nav-heading">WORKSPACE</div><nav id="navigation" aria-label="Main navigation"></nav><div class="sidebar-bottom"><div id="server-status" class="server-status"><span class="dot"></span> Checking connection</div><button id="logout" class="nav-item logout" type="button">↪ <span>Sign out</span></button></div></aside>
+    <div class="workspace"><header class="topbar"><button id="menu-button" class="icon-button" aria-label="Open navigation">☰</button><div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb">Overview</strong></div><div class="top-right"><span class="today" id="today"></span><button class="profile-button" id="profile-button"><span class="avatar" id="avatar">A</span><span id="top-name">Account</span></button></div></header>
+    <main id="main" tabindex="-1"><div id="page"></div></main><footer class="footer">AI Gym &amp; Fitness Assistant <span>Prototype · Estimates and demo data are clearly labeled.</span></footer></div>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

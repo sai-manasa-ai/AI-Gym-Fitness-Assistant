@@ -1,0 +1,21 @@
+food,serving_g,calories,protein_g,carbs_g,fat_g,diet_type
+Oats,100,389,16.9,66.3,6.9,vegan
+Cooked Rice,100,130,2.7,28.2,0.3,vegan
+Chapati,40,120,3.5,20.0,3.0,vegan
+Cooked Dal,100,116,9.0,20.0,0.4,vegan
+Paneer,100,265,18.0,3.0,20.0,vegetarian
+Tofu,100,76,8.0,1.9,4.8,vegan
+Boiled Egg,50,78,6.3,0.6,5.3,egg
+Chicken Breast,100,165,31.0,0.0,3.6,non_vegetarian
+Banana,100,89,1.1,22.8,0.3,vegan
+Apple,100,52,0.3,13.8,0.2,vegan
+Almonds,30,174,6.3,6.5,15.0,vegan
+Milk,100,61,3.2,4.8,3.3,vegetarian
+Curd,100,61,3.5,4.7,3.3,vegetarian
+Broccoli,100,34,2.8,6.6,0.4,vegan
+Carrot,100,41,0.9,9.6,0.2,vegan
+Cooked Chickpeas,100,164,8.9,27.4,2.6,vegan
+Idli,50,58,2.0,12.0,0.3,vegan
+Plain Dosa,100,168,4.0,29.0,4.0,vegan
+Cooked Fish,100,180,25.0,0.0,8.0,non_vegetarian
+Peanut Butter,32,188,8.0,6.0,16.0,vegan

@@ -1,0 +1,13 @@
+program_id,program_name,fitness_goal,fitness_level,session_minutes,sessions_per_week,duration_weeks,intensity,is_demo_program
+PRG001,Beginner Fitness Foundation,general_fitness,beginner,20,3,4,low,True
+PRG002,Beginner Weight Management,weight_loss,beginner,25,4,4,low,True
+PRG003,Intermediate Weight Management,weight_loss,intermediate,35,4,6,moderate,True
+PRG004,Beginner Muscle Development,muscle_gain,beginner,30,3,4,low,True
+PRG005,Intermediate Muscle Development,muscle_gain,intermediate,40,4,6,moderate,True
+PRG006,Advanced Strength Program,strength,advanced,50,4,8,high,True
+PRG007,Flexibility and Mobility,flexibility,beginner,20,3,4,low,True
+PRG008,Cardio Endurance Foundation,endurance,beginner,25,3,4,low,True
+PRG009,Intermediate General Fitness,general_fitness,intermediate,35,4,6,moderate,True
+PRG010,Beginner Strength Foundation,strength,beginner,25,3,4,low,True
+PRG011,Quick Daily Fitness,general_fitness,beginner,15,3,4,low,True
+PRG012,Intermediate Strength Program,strength,intermediate,35,4,6,moderate,True

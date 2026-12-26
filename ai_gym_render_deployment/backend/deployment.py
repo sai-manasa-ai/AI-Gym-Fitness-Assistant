@@ -57,7 +57,7 @@ def configure_deployment(app):
                 return jsonify(status="error", message="Cross-origin writes not allowed"), 403
         if request.endpoint == "auth.register" and not app.config["ALLOW_REGISTRATION"]:
             return jsonify(status="error", message="Public registration is disabled for this demonstration. Ask the project owner for evaluator access."), 403
-        if request.endpoint == "auth.login":
+        if request.endpoint in {"auth.login", "auth.register"}:
             # Bounded, single-process rate limit for the shared demonstration.
             now = monotonic()
             ip = request.remote_addr or "unknown"

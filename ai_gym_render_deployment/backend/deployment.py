@@ -65,7 +65,7 @@ def configure_deployment(app):
                 while attempts and attempts[0][0] <= now - 60:
                     attempts.popleft()
                 if sum(a[1] == ip for a in attempts) >= 10 or len(attempts) >= 100:
-                    return jsonify(status="error", message="Too many login requests. Try again in a minute."), 429
+                    return jsonify(status="error", message="Too many account requests. Try again in a minute."), 429
                 attempts.append((now, ip))
         if request.endpoint == "fitness_modules.trainer_frame" and not app.config["CAMERA_ENABLED"]:
             return jsonify(status="error", message="Live camera analysis is disabled in this hosted demonstration. Use the local version or the synthetic analyzer."), 403

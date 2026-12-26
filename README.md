@@ -116,4 +116,4 @@ For detailed instructions, see:
 
 **Lalitha Sai Manasa Panchagnula**
 
-Individual AI/ML certification project | 2026
+
